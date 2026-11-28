@@ -865,7 +865,7 @@ define Device/clx_s20l
   DEVICE_DTS_DIR := ../dts
   BOARD_NAME := supergateway_s20l
   KERNEL_SIZE := 32768k
-  SUPPORTED_DEVICES := supergateway,s20l
+  SUPPORTED_DEVICES := supergateway,s20l clx,s20l
   FILESYSTEMS := squashfs
   DEVICE_PACKAGES := kmod-usb3 kmod-mt7915e kmod-mt7986-firmware mt7986-wo-firmware \
 	kmod-fs-ext4 e2fsprogs f2fsck mkf2fs block-mount
