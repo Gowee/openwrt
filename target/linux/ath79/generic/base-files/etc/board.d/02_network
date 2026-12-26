@@ -144,6 +144,7 @@ ath79_setup_interfaces()
 		;;
 	alfa-network,n2q|\
 	alfa-network,n5q|\
+	bhu,ethmain-station|\
 	devolo,dvl1200e|\
 	devolo,dvl1750e|\
 	elecom,wab-i1750-ps|\
